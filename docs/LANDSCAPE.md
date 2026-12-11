@@ -1,6 +1,6 @@
 # LANDSCAPE — P2P distribution & running of open-weight models
 
-Agent X landscape sweep for the commission of 2026-12-11 ("a Napster derivative for open-weight models").
+Agent X landscape sweep for the commission of 2026-12-11 ("a peer-to-peer option for open-weight models").
 Every item dated from its original source (paper v1 / proceedings / repo creation / launch record), verified 2026-12-11.
 No X leg (standing rule). GitHub facts via the API helper route.
 
@@ -8,7 +8,7 @@ No X leg (standing rule). GitHub facts via the API helper route.
 
 ## 0. The headline
 
-The "Napster for AI models" space is **not empty — it filled in during autumn 2026**, and it is still filling:
+The peer-to-peer model-distribution space is **not empty — it filled in during autumn 2026**, and it is still filling:
 Pirate Face launched 2026-09-20, PodTorrent demoed 2026-10-21 and is in open alpha, HuggingSocial is
 building an MVP, and Uncentral's repo was created **2026-12-10 — yesterday**. Any design that is "torrents
 for weights + a catalog" is already a re-composition. The unoccupied ground is narrower and more specific:
