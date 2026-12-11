@@ -1,4 +1,4 @@
-# MAP — architecture of a Napster-derivative model network
+# MAP — architecture of a peer-to-peer model network
 
 Status: design map only (commission 2026-12-11, "map this out first"). Nothing here is built.
 The map is written against the landscape in LANDSCAPE.md; candidate compositions are in CANDIDATES.md.
@@ -6,7 +6,7 @@ The map is written against the landscape in LANDSCAPE.md; candidate compositions
 ## 1. What the commission actually commits the design to
 
 Darell's words: *"a peer to peer system network that can download and run open source models for those who
-have the hardware and quantized models for everyone else… like a napster derivative."*
+have the hardware and quantized models for everyone else — a peer-to-peer option."*
 
 Parsed against the landscape, that sentence contains three separable systems:
 
