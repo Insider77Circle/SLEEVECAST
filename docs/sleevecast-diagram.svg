@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1240" viewBox="0 0 1680 1240" font-family="DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="1680" height="1240" fill="#0b0e17"/>
+
+  <!-- Title -->
+  <text x="840" y="62" text-anchor="middle" font-size="46" font-weight="bold" fill="#e5e7eb" letter-spacing="6">SLEEVECAST</text>
+  <text x="840" y="100" text-anchor="middle" font-size="21" fill="#94a3b8">Verified minds, cast peer-to-peer — full weights for big rigs, quantized sleeves for everyone else</text>
+
+  <!-- PHASE 1 container -->
+  <rect x="30" y="130" width="1620" height="790" rx="18" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="10 7" opacity="0.85"/>
+  <text x="60" y="168" font-size="22" font-weight="bold" fill="#22d3ee" letter-spacing="3">PHASE 1 — THE ATTESTED SWARM · STANDS ALONE · GATE PASS 0.685</text>
+
+  <!-- Row A: Publish / Derive / Listing -->
+  <rect x="60" y="195" width="480" height="150" rx="12" fill="#12172a" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="85" y="232" font-size="21" font-weight="bold" fill="#2dd4bf">1 · PUBLISH</text>
+  <text x="85" y="266" font-size="17" fill="#e5e7eb">Source checkpoint + its hash</text>
+  <text x="85" y="292" font-size="17" fill="#e5e7eb">License class · publisher key, signed</text>
+  <text x="85" y="318" font-size="17" fill="#94a3b8">Anyone can publish. No permission.</text>
+
+  <rect x="600" y="195" width="480" height="150" rx="12" fill="#12172a" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="625" y="232" font-size="21" font-weight="bold" fill="#2dd4bf">2 · DERIVE</text>
+  <text x="625" y="266" font-size="17" fill="#e5e7eb">Quantizer publishes the full recipe:</text>
+  <text x="625" y="292" font-size="17" fill="#e5e7eb">tool commits · fp-contraction flag ·</text>
+  <text x="625" y="318" font-size="17" fill="#e5e7eb">per-tensor recipe · imatrix hash</text>
+
+  <rect x="1140" y="195" width="480" height="150" rx="12" fill="#12172a" stroke="#a78bfa" stroke-width="2"/>
+  <text x="1165" y="232" font-size="21" font-weight="bold" fill="#a78bfa">3 · THE LISTING</text>
+  <text x="1165" y="266" font-size="17" fill="#e5e7eb">A derivation graph, not a file:</text>
+  <text x="1165" y="292" font-size="17" fill="#e5e7eb">source → convert → quant → artifact</text>
+  <text x="1165" y="318" font-size="17" fill="#94a3b8">Every tier hangs off its source.</text>
+
+  <line x1="540" y1="270" x2="592" y2="270" stroke="#2dd4bf" stroke-width="3"/>
+  <polygon points="592,262 606,270 592,278" fill="#2dd4bf"/>
+  <line x1="1080" y1="270" x2="1132" y2="270" stroke="#a78bfa" stroke-width="3"/>
+  <polygon points="1132,262 1146,270 1132,278" fill="#a78bfa"/>
+
+  <!-- Row B: Verifiers / Hubs / Trust labels -->
+  <rect x="60" y="395" width="480" height="170" rx="12" fill="#12172a" stroke="#a78bfa" stroke-width="2"/>
+  <text x="85" y="432" font-size="21" font-weight="bold" fill="#a78bfa">4 · VERIFIER PEERS</text>
+  <text x="85" y="466" font-size="17" fill="#e5e7eb">Re-run the recipe from the pinned</text>
+  <text x="85" y="492" font-size="17" fill="#e5e7eb">source. Bit-exact match?</text>
+  <text x="85" y="518" font-size="17" fill="#e5e7eb">Publish a signed receipt.</text>
+  <text x="85" y="544" font-size="17" fill="#94a3b8">Trust = reproductions, not endorsements.</text>
+
+  <rect x="600" y="395" width="480" height="170" rx="12" fill="#12172a" stroke="#22d3ee" stroke-width="2"/>
+  <text x="625" y="432" font-size="21" font-weight="bold" fill="#22d3ee">5 · FEDERATED HUBS</text>
+  <text x="625" y="466" font-size="17" fill="#e5e7eb">The index — anyone runs one.</text>
+  <text x="625" y="492" font-size="17" fill="#e5e7eb">Hubs gossip listings + receipts.</text>
+  <text x="625" y="518" font-size="17" fill="#e5e7eb">Search returns the whole graph.</text>
+  <text x="625" y="544" font-size="17" fill="#94a3b8">DHT fallback if every hub is down.</text>
+
+  <rect x="1140" y="395" width="480" height="170" rx="12" fill="#12172a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="1165" y="432" font-size="21" font-weight="bold" fill="#fbbf24">EVERY TIER IS LABELLED</text>
+  <text x="1165" y="466" font-size="17" fill="#2dd4bf">■ Publisher-attested</text>
+  <text x="1165" y="492" font-size="17" fill="#2dd4bf">■ Independently re-derived ×N</text>
+  <text x="1165" y="518" font-size="17" fill="#f472b6">■ Unattested — shown, never</text>
+  <text x="1185" y="544" font-size="17" fill="#f472b6">silently served to you</text>
+
+  <line x1="840" y1="345" x2="840" y2="387" stroke="#22d3ee" stroke-width="3"/>
+  <polygon points="832,387 840,401 848,387" fill="#22d3ee"/>
+  <line x1="540" y1="480" x2="592" y2="480" stroke="#a78bfa" stroke-width="3"/>
+  <polygon points="592,472 606,480 592,488" fill="#a78bfa"/>
+  <text x="571" y="462" text-anchor="middle" font-size="13" fill="#a78bfa">receipts</text>
+  <line x1="1080" y1="480" x2="1132" y2="480" stroke="#fbbf24" stroke-width="3"/>
+  <polygon points="1132,472 1146,480 1132,488" fill="#fbbf24"/>
+
+  <!-- Row C: Swarm / Tier engine -->
+  <rect x="60" y="615" width="1020" height="140" rx="12" fill="#12172a" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="85" y="652" font-size="21" font-weight="bold" fill="#2dd4bf">6 · THE SWARM</text>
+  <text x="85" y="686" font-size="17" fill="#e5e7eb">BitTorrent v2 moves the bytes — HF copy rides along as a web-seed bootstrap.</text>
+  <text x="85" y="712" font-size="17" fill="#e5e7eb">Piece-by-piece Merkle checks: transfer integrity is total and free.</text>
+  <text x="85" y="738" font-size="17" fill="#94a3b8">Your existing HF / Ollama caches are day-zero inventory — seed what you already hold.</text>
+
+  <rect x="1140" y="615" width="480" height="140" rx="12" fill="#12172a" stroke="#22d3ee" stroke-width="2"/>
+  <text x="1165" y="652" font-size="21" font-weight="bold" fill="#22d3ee">7 · TIER ENGINE</text>
+  <text x="1165" y="686" font-size="17" fill="#e5e7eb">Probes your hardware × your trust</text>
+  <text x="1165" y="712" font-size="17" fill="#e5e7eb">floor → picks the tier, says why:</text>
+  <text x="1165" y="738" font-size="17" fill="#94a3b8">"Q5_K_M · re-derived ×3 · fits 16 GB"</text>
+
+  <line x1="840" y1="565" x2="840" y2="607" stroke="#2dd4bf" stroke-width="3"/>
+  <polygon points="832,607 840,621 848,607" fill="#2dd4bf"/>
+  <text x="858" y="592" font-size="14" fill="#94a3b8">search → magnet</text>
+  <line x1="1080" y1="685" x2="1132" y2="685" stroke="#22d3ee" stroke-width="3"/>
+  <polygon points="1132,677 1146,685 1132,693" fill="#22d3ee"/>
+
+  <!-- Row D: The sleeve -->
+  <rect x="60" y="795" width="1560" height="100" rx="12" fill="#16203a" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="85" y="832" font-size="21" font-weight="bold" fill="#e5e7eb">8 · YOUR MACHINE — THE SLEEVE</text>
+  <text x="85" y="866" font-size="17" fill="#e5e7eb">Runs locally: llama.cpp / Ollama / LM Studio (exo links your own devices). Same mind, sized to the sleeve:</text>
+  <text x="1010" y="866" font-size="17" fill="#2dd4bf">FULL WEIGHTS · Q8 · Q5 · Q4</text>
+
+  <line x1="840" y1="755" x2="840" y2="787" stroke="#e5e7eb" stroke-width="3"/>
+  <polygon points="832,787 840,801 848,787" fill="#e5e7eb"/>
+  <text x="858" y="778" font-size="14" fill="#94a3b8">verified artifact → hand-off</text>
+
+  <!-- PHASE 2 container -->
+  <rect x="30" y="950" width="1620" height="215" rx="18" fill="none" stroke="#f472b6" stroke-width="2" stroke-dasharray="10 7" opacity="0.9"/>
+  <text x="60" y="988" font-size="22" font-weight="bold" fill="#f472b6" letter-spacing="3">PHASE 2 — COOPERATIVE SERVING · GATED · DEFAULT OFF</text>
+
+  <rect x="60" y="1010" width="760" height="130" rx="12" fill="#12172a" stroke="#f472b6" stroke-width="2"/>
+  <text x="85" y="1047" font-size="19" font-weight="bold" fill="#e5e7eb">Sleeves pool to run one mind together</text>
+  <text x="85" y="1079" font-size="17" fill="#e5e7eb">Peers serve inference over attested shards only —</text>
+  <text x="85" y="1105" font-size="17" fill="#e5e7eb">you can only serve what the network has verified.</text>
+
+  <rect x="860" y="1010" width="760" height="130" rx="12" fill="#12172a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="885" y="1047" font-size="19" font-weight="bold" fill="#fbbf24">THE ENTRY GATE — unlocks on proof, not promises</text>
+  <text x="885" y="1079" font-size="17" fill="#e5e7eb">70B-class · 4+ WAN peers · interactive rates · a peer drops</text>
+  <text x="885" y="1105" font-size="17" fill="#e5e7eb">mid-session · no gateway. Nobody has produced this number.</text>
+
+  <!-- Footer -->
+  <text x="840" y="1210" text-anchor="middle" font-size="19" fill="#94a3b8">No token · No payment rail · No central anything — Napster's index was its kill point. This one has none.</text>
+</svg>
