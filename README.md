@@ -2,7 +2,7 @@
 
 **Verified minds, cast peer-to-peer.**
 
-A Napster-derivative network for open-weight AI models: full weights for those who have the hardware, quantized models for everyone else — where every quantized tier carries proof of how it was made, verified by independent re-derivation before the network will serve it.
+A peer-to-peer option for open-weight AI models: full weights for those who have the hardware, quantized models for everyone else — where every quantized tier carries proof of how it was made, verified by independent re-derivation before the network will serve it.
 
 ![SLEEVECAST architecture](docs/sleevecast-diagram.png)
 
