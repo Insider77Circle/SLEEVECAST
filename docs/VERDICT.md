@@ -43,7 +43,7 @@ both. Absent that, this candidate should not be re-argued from enthusiasm.
 
 ## The run's honest headline
 
-The commission's base concept — *a Napster for open-weight models* — **is already built, five times over,
+The commission's base concept — *a peer-to-peer option for open-weight models* — **is already built, five times over,
 as of this quarter** (Pirate Face 2026-09-20; PodTorrent 2026-10-21; HuggingSocial; Uncentral
 2026-12-10; TorrentCDN). Filing it as novel would have been a false claim, and the gate record shows the
 collision instead. What survives is narrower and better: **one candidate (NAPKIN) whose novelty lives in a
@@ -85,9 +85,8 @@ be re-seeded around the run problem with C3's falsification record as the starti
 4. **What is this, as an artifact?** A protocol spec + reference client (the mcp-trust-registry pattern —
    spec repo first), a product you'd operate a hub for, or a defensive-research publication? The three
    have different Phase 1s and different exposure.
-5. **Name.** "Napster derivative" is the right design lineage and the wrong trademark neighbourhood. If
-   this advances, it needs its own name before anything public — NAPKIN is a run-internal working label
-   (and a deliberate joke about the lineage), not a recommendation.
+5. **Name.** The design needed its own name before anything public — NAPKIN was a run-internal working
+   label, not a recommendation. Resolved 2026-12-11: the public name is SLEEVECAST (see NAME.md).
 
 ## Addendum (2026-12-11, second landscape leg) — kill-criteria check against the promoted wave
 
