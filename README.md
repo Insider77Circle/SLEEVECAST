@@ -54,7 +54,7 @@ Pre-registered kill criteria are in the verdict documents. If the 30-day public-
 
 ## Open questions (decisions, not bugs)
 
-1. **License posture** — permissive-only catalog, or license-class routing that carries conditions like Llama's in the listing? The network's legal shape; needs counsel.
+1. **License posture — DECIDED 2026-12-12.** This repo's code and spec are Apache 2.0 (see LICENSE). The catalog is permissive-only for Phase 1; Llama-class community licenses are gated to Phase 2, where their redistribution terms get license-class routing instead of silent absorption. Listings carry a `license_class` field — unknown means not listable.
 2. **Money** — token-free by design. Is a paid tier ever in scope, or is no-money a hard constraint? (Phase 2 serving burns GPU-hours, which pressures this.)
 3. **Artifact type** — protocol spec + reference client, an operated hub, or a research publication first? Each implies a different Phase 1.
 
