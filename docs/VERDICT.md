@@ -80,6 +80,11 @@ be re-seeded around the run problem with C3's falsification record as the starti
 2. **License posture.** Permissive-only catalog (Apache/MIT — clean, but no Llama), or license-class
    routing that lists Llama-family weights with their conditions carried in the listing? This is the legal
    shape of the whole network (MAP.md Fork F6) and it wants counsel, not just a preference.
+   **Resolved 2026-12-12:** split decision — the project's own code/spec is Apache 2.0 (LICENSE added to
+   the repo); the catalog runs permissive-only in Phase 1 (option (a)); license-class routing (option (b))
+   is deferred to Phase 2 for Llama-class community licenses, whose terms a conduit cannot silently
+   absorb. Listings carry a `license_class` field; unknown = not listable. Counsel review remains
+   advisable before Phase 2 opens.
 3. **Money.** C1 is designed token-free (tit-for-tat + derivation credit). PodTorrent's counter-bet is
    USD pricing. Is a paid tier ever in scope, or is no-money a hard design constraint?
 4. **What is this, as an artifact?** A protocol spec + reference client (the mcp-trust-registry pattern —
