@@ -1,0 +1,33 @@
+{
+ "listing_type": "source",
+ "listing_version": "sleevecast-listing/0.1",
+ "source": {
+  "model_id": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "checkpoint_hash": {
+   "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+   "files": [
+    {
+     "name": "model.safetensors",
+     "size": 988097824,
+     "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342"
+    },
+    {
+     "name": "config.json",
+     "size": 681,
+     "sha256": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b"
+    }
+   ]
+  },
+  "license_class": "apache-2.0"
+ },
+ "publisher_key": {
+  "algorithm": "ed25519",
+  "key_id": "65615d323f0f8c5fa13781b067a718560e102782a7859249b838fb8bd227e94f",
+  "public_key": "TAfpq6yLgdwuM3I5oRa8e8xhgmmOL7q3OctOSFMW9bg="
+ },
+ "signature": {
+  "signer_key_id": "65615d323f0f8c5fa13781b067a718560e102782a7859249b838fb8bd227e94f",
+  "value": "XGkN2PtLAbRt6eFdzFXvlC3y5U9U2B2xlCgMpz1BsF1IDXDuPCOJtWzXbwGhl+ESqzN1cZ2FiHaXZ63PjeVdCg=="
+ }
+}
