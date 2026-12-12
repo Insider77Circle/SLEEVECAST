@@ -36,7 +36,7 @@ Parsed against the landscape, that sentence contains three separable systems:
 ## 3. Flows
 
 **Publish.** Author (or any peer holding the source) publishes a *source listing*: source checkpoint hash
-(safetensors), license class, publisher key. A quantizer publishes a *derivation listing* hanging off it:
+(safetensors), license class (unknown = not listable), publisher key. A quantizer publishes a *derivation listing* hanging off it:
 {source hash → convert step (tool, commit) → quant step (tool, commit, fp_contraction flag, per-tensor
 recipe, imatrix hash) → artifact (BEP-52 Merkle root, size, tier label)} + the quantizer's signature, and
 optionally a self-attestation that they re-derived it clean. Hubs accept the listing into the graph.
@@ -144,7 +144,9 @@ carried in the listing, seeding opt-in per user; gated/restricted = never listed
 (the 2023 leak's posture): recreates Napster's fact pattern with better technology. Base case: (b), with
 (a) as the fallback if counsel reads hub knowledge+delisting-ability as Napster's control test. **This
 fork is legal, not technical, and it is above the design's pay grade — it is Darell's call with counsel,
-flagged as such in VERDICT.md.**
+flagged as such in VERDICT.md.** **Decided 2026-12-12:** Phase 1 takes (a) permissive-only; (b)
+license-class routing is the Phase 2 posture for Llama-class community licenses; the project's own
+code/spec is Apache 2.0 (LICENSE in the repo root).
 
 **F7 — Bootstrap inventory.** (a) Empty network, publish-and-pray. (b) **Harvest the caches**: detect
 artifacts users already hold from HF/Ollama/LM Studio and offer one-click seeding (Uncentral's move —
