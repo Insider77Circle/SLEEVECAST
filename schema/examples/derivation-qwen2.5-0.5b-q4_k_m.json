@@ -1,0 +1,65 @@
+{
+ "listing_type": "derivation",
+ "listing_version": "sleevecast-listing/0.1",
+ "source_ref": {
+  "checkpoint_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "license_class": "apache-2.0"
+ },
+ "steps": {
+  "convert": {
+   "tool": "llama.cpp convert_hf_to_gguf.py",
+   "tool_version": "1.1.1-dev (build 13171, commit 88405c1af)",
+   "tool_commit": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+   "input_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+   "output_sha256": "240ced6d16d81c1ec216a6b257cf8ee5948054f254f7e63eb3966d16ed2ccaec",
+   "output_size": 994156320,
+   "output_format": "gguf-f16",
+   "command": "venv/bin/python src/llama.cpp/convert_hf_to_gguf.py models/qwen2.5-0.5b --outfile run-a/qwen2.5-0.5b-F16.gguf --outtype f16"
+  },
+  "quant": {
+   "tool": "llama.cpp llama-quantize",
+   "tool_version": "1.1.1-dev (build 13171, commit 88405c1af)",
+   "tool_commit": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+   "tier": "Q4_K_M",
+   "fp_contraction": {
+    "status": "not-exposed-by-tool",
+    "note": "Stock llama.cpp b13171 exposes no fp-contraction control: no flag in llama-quantize --help and no fp-contract setting in the source tree. Upstream PR #25353 (-ffp-contract=off on ggml-quants.c) was still open/unmerged on 2026-12-12. The reproduction evidence in this listing is same-binary, same-machine only."
+   },
+   "imatrix": {
+    "used": false,
+    "sha256": null
+   },
+   "per_tensor_recipe": {
+    "strategy": "llama.cpp built-in per-tensor type rules for tier Q4_K_M; no --tensor-type overrides, no --imatrix",
+    "overrides": [],
+    "tensor_types_sha256": "c9ea10fad0a1fd302b769f9c00ebbf27ca69444a85b6b8284fd451186265ca68"
+   },
+   "input_sha256": "240ced6d16d81c1ec216a6b257cf8ee5948054f254f7e63eb3966d16ed2ccaec",
+   "output_sha256": "352996f72c78f7cfdb35c5554ceaf4d71108d32373ec9b88fa567e9bae68c643",
+   "command": "tools/llama-b13171/llama-quantize run-a/qwen2.5-0.5b-F16.gguf run-a/qwen2.5-0.5b-Q4_K_M.gguf Q4_K_M 4"
+  }
+ },
+ "artifact": {
+  "sha256": "352996f72c78f7cfdb35c5554ceaf4d71108d32373ec9b88fa567e9bae68c643",
+  "size": 397807392,
+  "tier_label": "Q4_K_M",
+  "merkle_root": {
+   "scheme": "bep52",
+   "value": "bab4ad59c8bfc70379010ee73693fe75cdad13a283c7bbea048cd3cdb91f3f9e"
+  }
+ },
+ "quantizer_key": {
+  "algorithm": "ed25519",
+  "key_id": "65615d323f0f8c5fa13781b067a718560e102782a7859249b838fb8bd227e94f",
+  "public_key": "TAfpq6yLgdwuM3I5oRa8e8xhgmmOL7q3OctOSFMW9bg="
+ },
+ "attestation": {
+  "status": "publisher-attested",
+  "receipts": 0,
+  "self_attested_rederived": true
+ },
+ "signature": {
+  "signer_key_id": "65615d323f0f8c5fa13781b067a718560e102782a7859249b838fb8bd227e94f",
+  "value": "xfXNABaUtztMR53Au1kqUT/CKvx0fLP5/o/hrzb8WmAmg89cJs1R2ulgeF+TgBhMNwJbx4nhcvuQ8Pb4mTsCCQ=="
+ }
+}
