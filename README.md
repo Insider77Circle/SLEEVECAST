@@ -33,7 +33,7 @@ The fused design includes a cooperative-serving layer: peers pooling attested sh
 
 ## Status — read this first
 
-**This is a design, not a build.** Nothing here is running code. The design has been through an adversarial gate review (the JEV gate in the Research & Innovation Engine):
+**This is a design with its first code — not a built network.** The design has been through an adversarial gate review (the JEV gate in the Research & Innovation Engine). The first build step landed 2026-12-12: a determinism spike proving the specified quantize pipeline re-derives bit-exact artifacts from source on the same machine (both tiers tested), and listing schema v0.1 with a working validator. Cross-architecture determinism is untested; no client, swarm, or hub exists yet:
 
 - **Phase 1 (attested-tier swarm): PASS — 0.685**
 - **Fused design (Phase 1 + gated Phase 2): PASS — 0.655**, margin 0.005 over the bar; phasing *lowered* the score vs Phase 1 alone, and the pass certifies the phased programme, not Phase 2
@@ -50,7 +50,9 @@ Pre-registered kill criteria are in the verdict documents. If the 30-day public-
 - [VERDICT.md](docs/VERDICT.md) — gate scores with bases, kill criteria, open questions
 - [FUSION-GATE.md](docs/FUSION-GATE.md) — the re-gate of the fused two-phase design
 - [NAME.md](docs/NAME.md) — why SLEEVECAST, and the names that died in collision checks getting here
-- Diagram: [PNG](docs/sleevecast-diagram.png) · [SVG](docs/sleevecast-diagram.svg)
+- [SPIKE-REPORT.md](docs/SPIKE-REPORT.md) — the determinism spike: procedure, hashes, verdict (PASS, same-machine scope), and what remains untested
+- [schema/](schema/) — listing schema v0.1 (JSON Schema), the validator and its tests (16/16), and worked examples generated from the spike's real runs
+- Diagrams: [architecture PNG](docs/sleevecast-diagram.png) · [architecture SVG](docs/sleevecast-diagram.svg) · [schema PNG](docs/schema-diagram.png) · [schema SVG](docs/schema-diagram.svg)
 
 ## Open questions (decisions, not bugs)
 
