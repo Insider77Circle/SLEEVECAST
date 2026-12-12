@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1300" viewBox="0 0 1680 1300" font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1680" height="1300" fill="#0b0e17"/>
+<text x="840" y="60" text-anchor="middle" font-size="40" fill="#e5e7eb" font-weight="bold" letter-spacing="4">SLEEVECAST — THE LISTING SCHEMA</text>
+<text x="840" y="96" text-anchor="middle" font-size="19" fill="#94a3b8">A derivation graph, not a file · sleevecast-listing/0.1 · field names exactly as written in the schema</text>
+<rect x="40" y="140" width="460" height="470" rx="12" fill="#12172a" stroke="#2dd4bf" stroke-width="2"/>
+<text x="65" y="182" text-anchor="start" font-size="21" fill="#2dd4bf" font-weight="bold">SOURCE LISTING</text>
+<text x="65" y="222" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">listing_type: "source"</text>
+<text x="65" y="248" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source.model_id</text>
+<text x="65" y="274" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source.revision</text>
+<text x="65" y="300" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source.checkpoint_hash.sha256</text>
+<text x="65" y="326" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source.checkpoint_hash.files[]</text>
+<text x="65" y="352" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source.license_class</text>
+<text x="65" y="378" text-anchor="start" font-size="16.5" fill="#94a3b8">the root every derivation hangs off;</text>
+<text x="65" y="404" text-anchor="start" font-size="16.5" fill="#94a3b8">hash of the primary weights file</text>
+<text x="65" y="430" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">publisher_key  (algorithm: ed25519,</text>
+<text x="65" y="456" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">  key_id, public_key)</text>
+<text x="65" y="482" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">signature  (signer_key_id, value)</text>
+<text x="65" y="508" text-anchor="start" font-size="16.5" fill="#94a3b8">signed by the publisher key;</text>
+<text x="65" y="534" text-anchor="start" font-size="16.5" fill="#94a3b8">reputation attaches to key_id</text>
+<rect x="580" y="140" width="520" height="470" rx="12" fill="#12172a" stroke="#a78bfa" stroke-width="2"/>
+<text x="605" y="182" text-anchor="start" font-size="21" fill="#a78bfa" font-weight="bold">DERIVATION LISTING</text>
+<text x="605" y="218" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">listing_type: "derivation"</text>
+<text x="605" y="242" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source_ref.checkpoint_sha256</text>
+<text x="605" y="266" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">source_ref.license_class</text>
+<rect x="605" y="300" width="470" height="128" rx="8" fill="#16203a" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="625" y="330" text-anchor="start" font-size="17" fill="#2dd4bf" font-weight="bold">steps.convert</text>
+<text x="625" y="360" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">tool · tool_commit · input_sha256</text>
+<text x="625" y="384" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">output_sha256 · output_size</text>
+<text x="625" y="408" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">output_format · command</text>
+<text x="840" y="452" text-anchor="middle" font-size="18" fill="#a78bfa">▼</text>
+<rect x="605" y="462" width="470" height="128" rx="8" fill="#16203a" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="625" y="492" text-anchor="start" font-size="17" fill="#2dd4bf" font-weight="bold">steps.quant</text>
+<text x="625" y="522" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">tool · tool_commit · tier</text>
+<text x="625" y="546" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">fp_contraction.status · imatrix</text>
+<text x="625" y="570" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">per_tensor_recipe · output_sha256</text>
+<rect x="1180" y="140" width="460" height="470" rx="12" fill="#12172a" stroke="#a78bfa" stroke-width="2"/>
+<text x="1205" y="182" text-anchor="start" font-size="21" fill="#a78bfa" font-weight="bold">ARTIFACT</text>
+<text x="1205" y="222" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">artifact.sha256</text>
+<text x="1205" y="248" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">artifact.size · artifact.tier_label</text>
+<text x="1205" y="274" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">artifact.merkle_root</text>
+<text x="1205" y="300" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">  (scheme: "bep52")</text>
+<text x="1205" y="326" text-anchor="start" font-size="16.5" fill="#94a3b8">transfer integrity: bytes == root.</text>
+<text x="1205" y="352" text-anchor="start" font-size="16.5" fill="#94a3b8">manufacture integrity: the chain.</text>
+<text x="1205" y="378" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">quantizer_key · signature</text>
+<rect x="1205" y="428" width="410" height="158" rx="8" fill="#16203a" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="1225" y="458" text-anchor="start" font-size="17" fill="#fbbf24" font-weight="bold">attestation.status</text>
+<text x="1225" y="488" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">"publisher-attested"</text>
+<text x="1225" y="512" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">"independently-re-derived"</text>
+<text x="1225" y="536" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">  (receipts ≥ 1, required)</text>
+<text x="1225" y="560" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">"unattested"</text>
+<line x1="500" y1="375" x2="564" y2="375" stroke="#2dd4bf" stroke-width="3"/>
+<polygon points="564,367 578,375 564,383" fill="#2dd4bf"/>
+<line x1="1100" y1="375" x2="1164" y2="375" stroke="#a78bfa" stroke-width="3"/>
+<polygon points="1164,367 1178,375 1164,383" fill="#a78bfa"/>
+<text x="40" y="668" text-anchor="start" font-size="21" fill="#fbbf24" font-weight="bold" letter-spacing="2">VALIDATION — THREE GATES BEFORE A LISTING EXISTS</text>
+<rect x="40" y="690" width="500" height="250" rx="12" fill="#12172a" stroke="#fbbf24" stroke-width="2"/>
+<text x="65" y="730" text-anchor="start" font-size="19" fill="#fbbf24" font-weight="bold">GATE 1 · SCHEMA</text>
+<text x="65" y="766" text-anchor="start" font-size="16.5" fill="#94a3b8">license_class is an enum of known</text>
+<text x="65" y="791" text-anchor="start" font-size="16.5" fill="#94a3b8">classes. There is no "unknown" value:</text>
+<text x="65" y="816" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">unknown license_class</text>
+<text x="65" y="841" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">  = fails validation = NOT LISTABLE</text>
+<text x="65" y="866" text-anchor="start" font-size="16.5" fill="#94a3b8">a derivation missing steps.convert</text>
+<text x="65" y="891" text-anchor="start" font-size="16.5" fill="#94a3b8">or steps.quant fails here too</text>
+<rect x="580" y="690" width="520" height="250" rx="12" fill="#12172a" stroke="#fbbf24" stroke-width="2"/>
+<text x="605" y="730" text-anchor="start" font-size="19" fill="#fbbf24" font-weight="bold">GATE 2 · CHAIN LINKS</text>
+<text x="605" y="766" text-anchor="start" font-size="16.5" fill="#94a3b8">cross-field equalities the schema</text>
+<text x="605" y="791" text-anchor="start" font-size="16.5" fill="#94a3b8">cannot express — the validator checks:</text>
+<text x="605" y="816" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">convert.input == source checkpoint</text>
+<text x="605" y="841" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">quant.input == convert.output</text>
+<text x="605" y="866" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">quant.output == artifact.sha256</text>
+<text x="605" y="891" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">quant.tier == artifact.tier_label</text>
+<rect x="1140" y="690" width="500" height="250" rx="12" fill="#12172a" stroke="#fbbf24" stroke-width="2"/>
+<text x="1165" y="730" text-anchor="start" font-size="19" fill="#fbbf24" font-weight="bold">GATE 3 · PHASE-1 ADMISSION</text>
+<text x="1165" y="766" text-anchor="start" font-size="16.5" fill="#94a3b8">valid ≠ admitted. Phase 1 takes</text>
+<text x="1165" y="791" text-anchor="start" font-size="16.5" fill="#94a3b8">permissive classes only (F6, decided):</text>
+<text x="1165" y="816" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">apache-2.0 · mit · bsd · isc ·</text>
+<text x="1165" y="841" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">mpl-2.0 · other-permissive</text>
+<text x="1165" y="866" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">llama-community → Phase 2</text>
+<text x="1165" y="891" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">gated-restricted → never</text>
+<rect x="40" y="980" width="1600" height="250" rx="12" fill="#12172a" stroke="#22d3ee" stroke-width="2" stroke-dasharray="10 7"/>
+<text x="65" y="1022" text-anchor="start" font-size="19" fill="#22d3ee" font-weight="bold" letter-spacing="2">FIRST REAL INSTANCE — FROM THE DETERMINISM SPIKE (THIS BUILD)</text>
+<text x="65" y="1062" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">Qwen/Qwen2.5-0.5B @ 060db649 · license_class: apache-2.0 · source sha256 88c14255…</text>
+<text x="65" y="1089" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">convert → GGUF F16 240ced6d… → quant Q8_0 4afd6432… · Q4_K_M 352996f7…</text>
+<text x="65" y="1116" text-anchor="start" font-size="16.5" fill="#94a3b8">run B re-derived both tiers byte-identical (cmp clean) — same machine, same binary: attestation</text>
+<text x="65" y="1143" text-anchor="start" font-size="16.5" fill="#94a3b8">is publisher-attested + self_attested_rederived, receipts 0. Cross-architecture is NOT claimed.</text>
+<text x="65" y="1170" text-anchor="start" font-size="16.5" fill="#e5e7eb" font-family="DejaVu Sans Mono, monospace">fp_contraction.status: "not-exposed-by-tool" — PR #25353 still unmerged upstream</text>
+</svg>
